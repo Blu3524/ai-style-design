@@ -1,0 +1,653 @@
+{
+ "styles": [
+  {
+   "id": "song-woodblock",
+   "zh": "宋版刻本",
+   "start": 960,
+   "end": 1279,
+   "strong": [
+    "type",
+    "layout"
+   ],
+   "bridges": [
+    "vertical",
+    "whitespace",
+    "handmade",
+    "grid"
+   ],
+   "compositions": [
+    "vertical-columns",
+    "frame-border",
+    "marginalia"
+   ],
+   "regional": true
+  },
+  {
+   "id": "arts-crafts",
+   "zh": "工艺美术运动",
+   "start": 1880,
+   "end": 1910,
+   "strong": [
+    "type",
+    "ornament"
+   ],
+   "bridges": [
+    "ornament",
+    "handmade",
+    "grid"
+   ],
+   "compositions": [
+    "frame-border",
+    "text-block-fill"
+   ]
+  },
+  {
+   "id": "art-nouveau",
+   "zh": "新艺术",
+   "start": 1890,
+   "end": 1910,
+   "strong": [
+    "type",
+    "ornament"
+   ],
+   "bridges": [
+    "ornament",
+    "letter-image",
+    "handmade"
+   ],
+   "compositions": [
+    "frame-border",
+    "path-flow",
+    "single-object"
+   ]
+  },
+  {
+   "id": "vienna-secession",
+   "zh": "维也纳分离派",
+   "start": 1897,
+   "end": 1914,
+   "strong": [
+    "type",
+    "layout"
+   ],
+   "bridges": [
+    "grid",
+    "ornament",
+    "letter-image",
+    "geometry"
+   ],
+   "compositions": [
+    "text-block-fill",
+    "stacked-bands",
+    "frame-border"
+   ]
+  },
+  {
+   "id": "plakatstil",
+   "zh": "德国海报风格",
+   "start": 1905,
+   "end": 1925,
+   "strong": [
+    "color",
+    "layout"
+   ],
+   "bridges": [
+    "flat",
+    "object",
+    "contrast"
+   ],
+   "compositions": [
+    "single-object",
+    "split-field"
+   ]
+  },
+  {
+   "id": "dada",
+   "zh": "达达",
+   "start": 1916,
+   "end": 1924,
+   "strong": [
+    "type",
+    "layout"
+   ],
+   "bridges": [
+    "collage",
+    "letter-image",
+    "handmade",
+    "diagonal"
+   ],
+   "compositions": [
+    "scattered-collage",
+    "type-as-image"
+   ]
+  },
+  {
+   "id": "de-stijl",
+   "zh": "风格派",
+   "start": 1917,
+   "end": 1931,
+   "strong": [
+    "layout",
+    "color"
+   ],
+   "bridges": [
+    "grid",
+    "geometry",
+    "flat",
+    "whitespace"
+   ],
+   "compositions": [
+    "asymmetric-grid",
+    "split-field"
+   ]
+  },
+  {
+   "id": "constructivism",
+   "zh": "俄国构成主义",
+   "start": 1919,
+   "end": 1934,
+   "strong": [
+    "layout",
+    "color"
+   ],
+   "bridges": [
+    "diagonal",
+    "geometry",
+    "collage",
+    "contrast",
+    "machine"
+   ],
+   "compositions": [
+    "diagonal",
+    "radial",
+    "scattered-collage"
+   ]
+  },
+  {
+   "id": "bauhaus",
+   "zh": "包豪斯与新字体排印",
+   "start": 1919,
+   "end": 1933,
+   "strong": [
+    "layout",
+    "type"
+   ],
+   "bridges": [
+    "geometry",
+    "grid",
+    "diagonal",
+    "machine"
+   ],
+   "compositions": [
+    "asymmetric-grid",
+    "diagonal",
+    "stacked-bands"
+   ]
+  },
+  {
+   "id": "art-deco",
+   "zh": "装饰艺术",
+   "start": 1920,
+   "end": 1939,
+   "strong": [
+    "type",
+    "ornament"
+   ],
+   "bridges": [
+    "geometry",
+    "ornament",
+    "machine",
+    "object"
+   ],
+   "compositions": [
+    "centered-axis",
+    "radial",
+    "single-object"
+   ]
+  },
+  {
+   "id": "shanghai-modern",
+   "zh": "民国上海摩登",
+   "start": 1920,
+   "end": 1945,
+   "strong": [
+    "type",
+    "ornament"
+   ],
+   "bridges": [
+    "ornament",
+    "geometry",
+    "letter-image",
+    "vertical"
+   ],
+   "compositions": [
+    "frame-border",
+    "type-as-image",
+    "vertical-columns"
+   ],
+   "regional": true
+  },
+  {
+   "id": "midcentury",
+   "zh": "美国中世纪现代",
+   "start": 1945,
+   "end": 1965,
+   "strong": [
+    "color",
+    "layout"
+   ],
+   "bridges": [
+    "flat",
+    "collage",
+    "object",
+    "handmade"
+   ],
+   "compositions": [
+    "scattered-collage",
+    "single-object",
+    "stacked-bands"
+   ]
+  },
+  {
+   "id": "swiss",
+   "zh": "瑞士国际主义",
+   "start": 1950,
+   "end": 1975,
+   "strong": [
+    "layout",
+    "type"
+   ],
+   "bridges": [
+    "grid",
+    "whitespace",
+    "geometry",
+    "contrast"
+   ],
+   "compositions": [
+    "modular-grid",
+    "asymmetric-grid",
+    "diagonal",
+    "edge-crop"
+   ]
+  },
+  {
+   "id": "polish-poster",
+   "zh": "波兰海报学派",
+   "start": 1950,
+   "end": 1985,
+   "strong": [
+    "color",
+    "type"
+   ],
+   "bridges": [
+    "handmade",
+    "object",
+    "letter-image"
+   ],
+   "compositions": [
+    "single-object",
+    "type-as-image",
+    "centered-axis"
+   ]
+  },
+  {
+   "id": "japanese-modern",
+   "zh": "日本现代平面",
+   "start": 1960,
+   "end": 1990,
+   "strong": [
+    "color",
+    "layout"
+   ],
+   "bridges": [
+    "flat",
+    "geometry",
+    "whitespace",
+    "vertical",
+    "object"
+   ],
+   "compositions": [
+    "single-object",
+    "modular-grid",
+    "radial",
+    "vertical-columns"
+   ]
+  },
+  {
+   "id": "psychedelic",
+   "zh": "迷幻海报",
+   "start": 1965,
+   "end": 1972,
+   "strong": [
+    "color",
+    "type"
+   ],
+   "bridges": [
+    "letter-image",
+    "contrast",
+    "ornament"
+   ],
+   "compositions": [
+    "type-as-image",
+    "text-block-fill",
+    "path-flow"
+   ]
+  },
+  {
+   "id": "new-wave",
+   "zh": "新浪潮排印",
+   "start": 1970,
+   "end": 1990,
+   "strong": [
+    "type",
+    "layout"
+   ],
+   "bridges": [
+    "grid",
+    "collage",
+    "diagonal",
+    "contrast"
+   ],
+   "compositions": [
+    "layered-depth",
+    "asymmetric-grid",
+    "stacked-bands"
+   ]
+  },
+  {
+   "id": "punk-zine",
+   "zh": "朋克与小志",
+   "start": 1976,
+   "end": 1985,
+   "strong": [
+    "type",
+    "layout"
+   ],
+   "bridges": [
+    "collage",
+    "handmade",
+    "contrast"
+   ],
+   "compositions": [
+    "scattered-collage",
+    "stacked-bands"
+   ]
+  },
+  {
+   "id": "memphis",
+   "zh": "孟菲斯",
+   "start": 1981,
+   "end": 1988,
+   "strong": [
+    "color",
+    "ornament"
+   ],
+   "bridges": [
+    "geometry",
+    "contrast",
+    "ornament",
+    "flat"
+   ],
+   "compositions": [
+    "repeat-pattern",
+    "scattered-collage",
+    "split-field"
+   ]
+  },
+  {
+   "id": "deconstruct",
+   "zh": "解构排印",
+   "start": 1985,
+   "end": 2000,
+   "strong": [
+    "type",
+    "layout"
+   ],
+   "bridges": [
+    "collage",
+    "letter-image",
+    "handmade"
+   ],
+   "compositions": [
+    "layered-depth",
+    "edge-crop",
+    "scattered-collage"
+   ]
+  },
+  {
+   "id": "rave-techno",
+   "zh": "锐舞与科技视觉",
+   "start": 1988,
+   "end": 2002,
+   "strong": [
+    "type",
+    "color"
+   ],
+   "bridges": [
+    "machine",
+    "grid",
+    "contrast",
+    "geometry"
+   ],
+   "compositions": [
+    "index-list",
+    "layered-depth",
+    "modular-grid"
+   ]
+  },
+  {
+   "id": "y2k",
+   "zh": "千禧数码",
+   "start": 1997,
+   "end": 2004,
+   "strong": [
+    "color",
+    "type"
+   ],
+   "bridges": [
+    "machine",
+    "geometry",
+    "object"
+   ],
+   "compositions": [
+    "single-object",
+    "radial",
+    "path-flow"
+   ]
+  },
+  {
+   "id": "web-brutalism",
+   "zh": "网页粗野主义",
+   "start": 2014,
+   "end": 2022,
+   "strong": [
+    "layout",
+    "type"
+   ],
+   "bridges": [
+    "grid",
+    "contrast",
+    "machine"
+   ],
+   "compositions": [
+    "index-list",
+    "edge-crop",
+    "stacked-bands"
+   ]
+  },
+  {
+   "id": "kinetic-variable",
+   "zh": "可变与动态字体",
+   "start": 2016,
+   "end": 2026,
+   "strong": [
+    "type"
+   ],
+   "bridges": [
+    "letter-image",
+    "grid",
+    "machine",
+    "contrast"
+   ],
+   "compositions": [
+    "type-as-image",
+    "repeat-pattern",
+    "edge-crop"
+   ]
+  },
+  {
+   "id": "push-pin",
+   "zh": "图钉工作室与美国折衷主义",
+   "start": 1954,
+   "end": 1980,
+   "strong": [
+    "ornament",
+    "color",
+    "type"
+   ],
+   "bridges": [
+    "ornament",
+    "flat",
+    "handmade",
+    "object"
+   ],
+   "compositions": [
+    "single-object",
+    "frame-border",
+    "path-flow"
+   ]
+  },
+  {
+   "id": "cuban-poster",
+   "zh": "古巴海报",
+   "start": 1960,
+   "end": 1980,
+   "strong": [
+    "color",
+    "layout"
+   ],
+   "bridges": [
+    "flat",
+    "object",
+    "contrast"
+   ],
+   "compositions": [
+    "single-object",
+    "repeat-pattern",
+    "radial"
+   ]
+  },
+  {
+   "id": "dutch-modern",
+   "zh": "荷兰系统设计",
+   "start": 1963,
+   "end": 1985,
+   "strong": [
+    "layout",
+    "type"
+   ],
+   "bridges": [
+    "grid",
+    "geometry",
+    "letter-image",
+    "whitespace"
+   ],
+   "compositions": [
+    "modular-grid",
+    "type-as-image",
+    "index-list"
+   ]
+  },
+  {
+   "id": "hand-cut",
+   "zh": "当代手作拼贴",
+   "start": 2010,
+   "end": 2026,
+   "strong": [
+    "type",
+    "color",
+    "layout"
+   ],
+   "bridges": [
+    "handmade",
+    "collage",
+    "contrast",
+    "letter-image"
+   ],
+   "compositions": [
+    "scattered-collage",
+    "text-block-fill",
+    "single-object"
+   ]
+  }
+ ],
+ "compositions": {
+  "centered-axis": "中轴对称",
+  "asymmetric-grid": "非对称网格",
+  "modular-grid": "模块网格",
+  "diagonal": "斜向动势",
+  "edge-crop": "巨字或图形出血裁切",
+  "type-as-image": "以字为图",
+  "vertical-columns": "竖排分栏",
+  "frame-border": "边框围合",
+  "radial": "放射",
+  "scattered-collage": "散点拼贴",
+  "single-object": "单一主体",
+  "text-block-fill": "文字填满版面",
+  "layered-depth": "叠层景深",
+  "split-field": "大色块分割",
+  "marginalia": "极端留白与边注",
+  "repeat-pattern": "重复图案",
+  "path-flow": "沿路径流动",
+  "stacked-bands": "水平堆叠条带",
+  "index-list": "目录清单"
+ },
+ "type_classes": {
+  "old-style-serif": "旧式衬线",
+  "transitional-serif": "过渡衬线",
+  "didone": "现代衬线（粗细强对比）",
+  "slab": "粗衬线",
+  "grotesque": "怪诞体无衬线",
+  "geometric-sans": "几何无衬线",
+  "humanist-sans": "人文无衬线",
+  "condensed": "窄体",
+  "extended": "宽体",
+  "blackletter": "哥特黑字母",
+  "script-hand": "手写与手绘",
+  "mono": "等宽",
+  "pixel": "像素与点阵",
+  "display-custom": "定制展示字",
+  "cjk-song": "宋体",
+  "cjk-hei": "黑体",
+  "cjk-kai": "楷体与手书",
+  "cjk-display": "中文美术字"
+ },
+ "roles": {
+  "skeleton": "骨架：决定版式结构",
+  "voice": "声音：决定字体气质",
+  "accent": "点缀：决定色彩或一处装饰"
+ },
+ "alignments": [
+  "left",
+  "right",
+  "center",
+  "justified",
+  "mixed",
+  "rotated",
+  "vertical"
+ ],
+ "densities": [
+  "sparse",
+  "medium",
+  "dense"
+ ],
+ "focals": [
+  "type",
+  "photo",
+  "illustration",
+  "object",
+  "pattern",
+  "data",
+  "none"
+ ]
+}
